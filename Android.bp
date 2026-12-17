@@ -1,0 +1,19 @@
+//
+// Prebuilt upstream FreeFileManager (https://github.com/cubewhy/FreeFileManager)
+// Package: dev.cubewhy.freefilemanager
+//
+// Uses presigned + preprocessed + dex_preopt disabled so the original upstream
+// APK signature (v2/v3) stays untouched and users can directly install newer
+// official FreeFileManager releases over this prebuilt app.
+//
+
+android_app_import {
+    name: "FreeFileManager",
+    apk: "FreeFileManager.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    product_specific: true,
+}
